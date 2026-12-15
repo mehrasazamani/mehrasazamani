@@ -1,16 +1,42 @@
-## Hi there 👋
+\<h1 align="center">Hi, I'm Mehrasa 👋\</h1>
 
-<!--
-**mehrasazamani/mehrasazamani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+\<h3 align="center">Computer Engineering Student | Front-End Developer\</h3>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👩‍💻 About Me
+
+- 🎓 Computer Engineering Student
+- 💻 Interested in Software Development & Web Design
+- 🌱 Currently learning and improving my programming skills
+- ✨ I enjoy turning ideas into real projects
+
+### 🛠️ Languages & Technologies
+
+- C++
+- C#
+- HTML
+- CSS
+- PHP
+
+### 💻 Tools
+
+- Visual Studio
+- VS Code
+- CLion
+- XAMPP
+
+### 🚀 Projects
+
+- 🎵 Mehrava – A Persian Music Website
+- 🏥 MediCore – Smart Clinic Management System
+
+### 📫 Contact Me
+
+- GitHub: [@mehrasazamani](https://github.com/mehrasazamani)
+- Email: [mehrasazamani6@gmail.com](mailto\:mehrasazamani6@gmail.com)
+- Telegram: @mehrasazmni
+
+---
+
+\<p align="center">✨ Always learning, always building. ✨\</p>
