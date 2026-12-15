@@ -1,6 +1,6 @@
-\<h1 align="center">Hi, I'm Mehrasa 👋\</h1>
+Hi, I'm Mehrasa 👋
 
-\<h3 align="center">Computer Engineering Student | Front-End Developer\</h3>
+Computer Engineering Student | Front-End Developer
 
 ---
 
@@ -39,4 +39,4 @@
 
 ---
 
-\<p align="center">✨ Always learning, always building. ✨\</p>
+✨ Always learning, always building. ✨
