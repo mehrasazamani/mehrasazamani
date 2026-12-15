@@ -37,6 +37,18 @@ Computer Engineering Student | Front-End Developer
 - Email: [mehrasazamani6@gmail.com](mailto\:mehrasazamani6@gmail.com)
 - Telegram: @mehrasazmni
 
+
+### 🧰 My Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cpp,cs,html,css,php" />
+</p>
+
+### 🔧 Tools I Use
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=visualstudio,vscode,clion,git,github" />
+</p>
 ---
 
 ✨ Always learning, always building. ✨
