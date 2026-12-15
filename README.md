@@ -49,6 +49,13 @@ Computer Engineering Student | Front-End Developer
 <p align="left">
   <img src="https://skillicons.dev/icons?i=visualstudio,vscode,clion,git,github" />
 </p>
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mehrasazamani&show_icons=true&theme=tokyonight" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehrasazamani&layout=compact&theme=tokyonight" height="170" />
+</p>
 ---
 
 ✨ Always learning, always building. ✨
